@@ -1,0 +1,26 @@
+# ── 비밀값 · 개인 설정 (절대 올리지 않음) ──
+API.env.local
+*.env.local
+.env
+excel_builder_web/settings.json
+
+# ── 만든 엑셀 · 다운로드 캐시 ──
+output/
+.dart_cache/
+**/.dart_cache/
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ── Node ──
+node_modules/
+dist/
+
+# ── OS · 편집기 · 엑셀 임시파일 ──
+.DS_Store
+Thumbs.db
+~$*.xlsx
+.vscode/
+.idea/
