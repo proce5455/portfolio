@@ -1,0 +1,15 @@
+# 파이프라인 (model_package)
+dart-fss>=0.5.0
+pandas>=2.0
+numpy
+openpyxl>=3.1
+beautifulsoup4
+lxml
+pyarrow
+requests
+python-dotenv
+pykrx>=1.2
+
+# 웹 화면용 파이썬 서버 (excel_builder_web)
+fastapi>=0.110
+uvicorn>=0.29
